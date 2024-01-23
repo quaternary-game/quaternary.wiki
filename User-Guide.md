@@ -14,4 +14,8 @@ Drag and drop mutations (insertion, deletion, substitution) to change the top se
 ## Punnett squares
 Fill out the Punnett square within the time limit to win the game!
 
+The parent allele combinations will be given to in the headers of the square. Click on a cell to type in the genotype of the offspring. The tab key can also be used to move the cursor to the next cell. The cell will give you active feedback and change its color to green when it is correct. Genotypes are case sensitive, and they are expected to be in alphabetical order.
+
+If you fill out all cells of the square correctly within the time limit, you win. You will be taken to a screen where you can choose your preferred offspring genotype/traits. 
+
 # FAQ
