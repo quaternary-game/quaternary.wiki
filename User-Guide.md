@@ -10,7 +10,12 @@ The objective of this game is to find complimentary sequences to the your tRNA. 
 [INSERT GAMEPLAY FOOTAGE HERE]
 ## Mutation
 Drag and drop mutations (insertion, deletion, substitution) to change the top sequence of DNA so that it is complementary to the bottom strand. Don't make any mistakes and you win the game!
-[INSERT GAMPLAY FOOTAGE HERE]
+
+
+https://github.com/quaternary-game/quaternary/assets/60514384/bdd0f157-e37c-4093-87eb-f736cb552abf
+
+
+
 ## Punnett squares
 Fill out the Punnett square within the time limit to win the game!
 
@@ -19,3 +24,5 @@ The parent allele combinations will be given to in the headers of the square. Cl
 If you fill out all cells of the square correctly within the time limit, you win. You will be taken to a screen where you can choose your preferred offspring genotype/traits. 
 
 # FAQ
+- Q: Which nucleotides (letters) bond to each other?
+- A: A bonds to T or U, C bonds to G 
