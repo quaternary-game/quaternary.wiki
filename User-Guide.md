@@ -10,7 +10,12 @@ Drag and drop traits onto your organisms to make them survive the harsh environm
 Minigames are accessible through the main menu.
 ## Build the codons
 The objective of this game is to find complimentary sequences to the your tRNA. If you catch the wrong nucleotide, you lose! Catch three correct nucleotides and you create an amino acid. Create enough amino acids and you win the game.
-[INSERT GAMEPLAY FOOTAGE HERE]
+
+
+https://github.com/quaternary-game/quaternary/assets/56883585/dd064105-b740-435e-9398-f19187ce7bd5
+
+
+
 ## Mutation
 Drag and drop mutations (insertion, deletion, substitution) to change the top sequence of DNA so that it is complementary to the bottom strand. Don't make any mistakes and you win the game!
 
