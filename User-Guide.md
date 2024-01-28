@@ -31,6 +31,8 @@ The parent allele combinations will be given to in the headers of the square. Cl
 
 If you fill out all cells of the square correctly within the time limit, you win. You will be taken to a screen where you can choose your preferred offspring genotype/traits. 
 
+https://private-user-images.githubusercontent.com/71360172/286354607-5010cd4c-20da-40e6-b044-ff522e55e56b.mp4?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MDY0NzM4NTIsIm5iZiI6MTcwNjQ3MzU1MiwicGF0aCI6Ii83MTM2MDE3Mi8yODYzNTQ2MDctNTAxMGNkNGMtMjBkYS00MGU2LWIwNDQtZmY1MjJlNTVlNTZiLm1wND9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDAxMjglMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQwMTI4VDIwMjU1MlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTFlZDA3M2MyNGE4YzNiYjBkZmE2NTJkMzNlM2UwM2IxOWM2ZDAyOWZiZTNkYTViODdjMjUzYmE0MGRlZjZiYWImWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JmFjdG9yX2lkPTAma2V5X2lkPTAmcmVwb19pZD0wIn0.uRftbj5Z1ntY-mqCx9AYzdpO7PTHBynAMw5REUZSFAc
+
 # FAQ
 - Q: Which nucleotides (letters) bond to each other?
 - A: A bonds to T or U, C bonds to G 
