@@ -1,5 +1,5 @@
 # Installation
-This game can be installed through various game platforms such as Steam. A development version of the game can be downloaded from the releases page of this repository.
+This game can be installed through various game platforms such as Steam. A development version of the game can be downloaded from the releases page of this repository. Get the latest release [here](https://github.com/quaternary-game/quaternary/releases/latest).
 
 # Main menu
 When opening the game, you will be presented with the main menu. 
