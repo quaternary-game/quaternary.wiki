@@ -1,8 +1,10 @@
 # Installation
-This game can be installed through various game platforms such as Steam. More details TBD.
+This game can be installed through various game platforms such as Steam. A development version of the game can be downloaded from the releases page of this repository.
 
+# Main menu
+When opening the game, you will be presented with the main menu. 
 # Main Game
-Much of this is still TBD.
+
 ## Trait system
 Drag and drop traits onto your organisms to make them survive the harsh environment! Ensure the survival of your species to win the game.
 
