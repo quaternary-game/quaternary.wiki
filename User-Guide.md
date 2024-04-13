@@ -2,11 +2,12 @@
 This game can be installed through various game platforms such as Steam. A development version of the game can be downloaded from the releases page of this repository. Get the latest release [here](https://github.com/quaternary-game/quaternary/releases/latest).
 
 # Main menu
-When opening the game, you will be presented with the main menu. 
+When opening the game, you will be presented with the main menu. Currently, the "Play" button will play the only level of the main game that exists (level 1). The Minigames button will redirect to menu with a list of playable minigames.
+
 # Main Game
 
 ## Trait system
-Drag and drop traits onto your organisms to make them survive the harsh environment! Ensure the survival of your species to win the game.
+Drag and drop traits onto your organisms to make them survive the harsh environment! Ensure the survival of your species to win the game. Run the interactive tutorial using the "?" button for more info.
 
 # Minigames
 Minigames are accessible through the main menu.
